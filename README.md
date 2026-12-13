@@ -1,7 +1,6 @@
 
 <div align="center">
-
-<img src="avatar.webp" width="220" alt="Developer Avatar"/>
+<img src="avatar.gif" width="220" alt="Developer Avatar"/>
 
 <h1>Hi, I'm Ashwini.</h1>
 
