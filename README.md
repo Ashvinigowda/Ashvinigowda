@@ -1,6 +1,7 @@
+
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Ashvinigowda/Ashvinigowda/main/avatar.gif" width="220" alt="Developer Avatar"/>
+<img src="avatar.gif" width="220" alt="Developer Avatar"/>
 
 <h1>Hi, I'm Ashwini.</h1>
 
@@ -10,26 +11,36 @@
 
 <br><br>
 
+<a href="https://github.com/Ashvinigowda">
 <img src="https://img.shields.io/badge/GitHub-343A40?style=flat-square&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://leetcode.com/u/Ashwinigowda/">
+<img src="https://img.shields.io/badge/LeetCode-879589?style=flat-square&logo=leetcode&logoColor=white"/>
+</a>
 
 <img src="https://komarev.com/ghpvc/?username=Ashvinigowda&label=Profile+Views&color=879589&style=flat-square"/>
 
 </div>
 
+---
+
 ### 01 / About Me
 
 Computer Science Engineering student with a background in Electronics and Communication Engineering.
 
-Passionate about building intelligent systems, developing software, and connecting hardware with technology to solve real-world problems.
+I enjoy building intelligent systems, developing software, and connecting hardware with technology to solve real-world problems.
 
 ```python
 class Developer:
     def __init__(self):
         self.name = "Ashwini L"
         self.role = "Computer Science Student"
+        self.background = "Electronics and Communication"
         self.interests = [
             "Artificial Intelligence",
             "Software Development",
+            "Cybersecurity",
             "Embedded Systems",
             "Internet of Things"
         ]
@@ -39,6 +50,7 @@ class Developer:
 
 - Exploring AI, Machine Learning and Computer Vision.
 - Building full-stack applications and intelligent systems.
+- Interested in cybersecurity and distributed systems.
 - Practising Data Structures and Algorithms through LeetCode.
 - Conducting hands-on electronics and IoT experiments for students.
 
@@ -50,7 +62,7 @@ class Developer:
 
 **Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=c,cpp,py,java,js&theme=light"/>
+<img src="https://skillicons.dev/icons?i=c,cpp,py,java,js,ts&theme=light"/>
 
 <br><br>
 
@@ -62,13 +74,19 @@ class Developer:
 
 **Backend & Databases**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,mysql&theme=light"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask,fastapi,mongodb,mysql&theme=light"/>
 
 <br><br>
 
 **Artificial Intelligence & Computer Vision**
 
-<img src="https://skillicons.dev/icons?i=pytorch,opencv&theme=light"/>
+<img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn&theme=light"/>
+
+<br>
+
+<img src="https://img.shields.io/badge/MediaPipe-E4E8E1?style=flat-square&logoColor=343A40"/>
+<img src="https://img.shields.io/badge/Machine_Learning-E0E5E9?style=flat-square"/>
+<img src="https://img.shields.io/badge/Computer_Vision-E9E5DF?style=flat-square"/>
 
 <br><br>
 
@@ -79,7 +97,7 @@ class Developer:
 <br>
 
 <img src="https://img.shields.io/badge/ESP32-E4E8E1?style=flat-square&logo=espressif&logoColor=343A40"/>
-<img src="https://img.shields.io/badge/Blynk-E0E5E9?style=flat-square&logoColor=343A40"/>
+<img src="https://img.shields.io/badge/Blynk-E0E5E9?style=flat-square"/>
 <img src="https://img.shields.io/badge/IoT-E9E5DF?style=flat-square"/>
 <img src="https://img.shields.io/badge/Embedded_C-E4E8E1?style=flat-square"/>
 
@@ -87,46 +105,62 @@ class Developer:
 
 **Development Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux&theme=light"/>
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux,postman&theme=light"/>
 
 </div>
 
 ---
 
-### 03 / Selected Projects
+### 03 / Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### HastaVaani
+<h3>01 — HastaVaani</h3>
 
-`AI · Computer Vision · IoT`
+<img src="https://img.shields.io/badge/AI_%26_Accessibility-E4E8E1?style=flat-square"/>
 
-An Indian Sign Language translation system combining computer vision and planned wearable sensor integration to improve accessible communication.
+<p>An Indian Sign Language translation system combining computer vision and planned wearable sensor integration to improve accessible communication.</p>
 
-**Tech Stack**
+<b>Technology Stack</b>
 
-Python, PyTorch, MediaPipe, ESP32
+<br><br>
 
-**Status:** In Development
+<img src="https://skillicons.dev/icons?i=py,pytorch,opencv,arduino&theme=light"/>
 
-[View Repository](https://github.com/Ashvinigowda/HastaVaani)
+<p><code>MediaPipe · ESP32 · Sensor Fusion</code></p>
+
+<b>Status:</b> In Development
+
+<br><br>
+
+<a href="https://github.com/Ashvinigowda/HastaVaani">
+<img src="https://img.shields.io/badge/View_Repository-343A40?style=flat-square&logo=github&logoColor=white"/>
+</a>
 
 </td>
 <td width="50%" valign="top">
 
-#### Image Encryption
+<h3>02 — CinemaShield 2.0 & AI Enmesh</h3>
 
-`Full-Stack · Cryptography`
+<img src="https://img.shields.io/badge/Cybersecurity_%26_Distributed_Systems-E0E5E9?style=flat-square"/>
 
-A web application that enables image encryption and decryption using the Blowfish algorithm.
+<p>A zero-trust digital cinema distribution prototype featuring encrypted video fragments, decentralized storage, integrity verification and memory-only playback.</p>
 
-**Tech Stack**
+<b>Technology Stack</b>
 
-React, Node.js, Express, CryptoJS
+<br><br>
 
-**Status:** Working Prototype
+<img src="https://skillicons.dev/icons?i=py,flask&theme=light"/>
+
+<p><code>AES-256-GCM · FFmpeg · Merkle Trees · REST APIs</code></p>
+
+<br>
+
+<a href="https://github.com/Ashvinigowda/Piracy_system">
+<img src="https://img.shields.io/badge/View_Repository-343A40?style=flat-square&logo=github&logoColor=white"/>
+</a>
 
 </td>
 </tr>
@@ -134,28 +168,124 @@ React, Node.js, Express, CryptoJS
 <tr>
 <td width="50%" valign="top">
 
-#### Bluetooth Controlled Robot
+<h3>03 — CityFlow Predictor</h3>
 
-`Embedded Systems · IoT`
+<img src="https://img.shields.io/badge/Machine_Learning_%26_Full_Stack-E0E5E9?style=flat-square"/>
 
-A smartphone-controlled robotic vehicle using wireless Bluetooth communication.
+<p>A public transport prediction system that estimates delays, crowd levels and arrival times using machine learning models trained on synthetic data.</p>
 
-**Tech Stack**
+<b>Technology Stack</b>
 
-Arduino UNO, HC-05, L298N, Embedded C
+<br><br>
+
+<img src="https://skillicons.dev/icons?i=react,ts,py,flask,sklearn&theme=light"/>
+
+<p><code>Random Forest · Predictive Analytics</code></p>
+
+<a href="https://github.com/Ashvinigowda/cityflow-predictor">
+<img src="https://img.shields.io/badge/View_Repository-343A40?style=flat-square&logo=github&logoColor=white"/>
+</a>
 
 </td>
 <td width="50%" valign="top">
 
-#### STEM & Technology Education
+<h3>04 — Smart Face Attendance</h3>
 
-`Electronics · IoT · Education`
+<img src="https://img.shields.io/badge/Computer_Vision_%26_Automation-E4E8E1?style=flat-square"/>
 
-Conducting practical technology experiments to help students explore electronics, sensors and programming through hands-on learning.
+<p>A computer vision project exploring face-based attendance automation.</p>
 
-**Focus**
+<b>Core Concepts</b>
 
-Arduino, Sensors, IoT, Prototyping
+<br><br>
+
+<p><code>Computer Vision · Face Recognition · Attendance Automation</code></p>
+
+<br>
+
+<a href="https://github.com/Ashvinigowda/smart-face-attendance">
+<img src="https://img.shields.io/badge/View_Repository-343A40?style=flat-square&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>05 — CivicTracker</h3>
+
+<img src="https://img.shields.io/badge/Civic_Technology_%26_Social_Impact-E4E8E1?style=flat-square"/>
+
+<p>A civic technology project focused on addressing community and public infrastructure challenges through software.</p>
+
+<b>Core Concepts</b>
+
+<br><br>
+
+<p><code>Civic Technology · Web Development · Social Impact</code></p>
+
+<a href="https://github.com/Ashvinigowda/civictracker">
+<img src="https://img.shields.io/badge/View_Repository-343A40?style=flat-square&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>06 — Image Encryption</h3>
+
+<img src="https://img.shields.io/badge/Cryptography_%26_Full_Stack-E0E5E9?style=flat-square"/>
+
+<p>A full-stack educational cryptography application implementing the Blowfish algorithm for image encryption and decryption.</p>
+
+<b>Technology Stack</b>
+
+<br><br>
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,js&theme=light"/>
+
+<p><code>Blowfish · CryptoJS · File Processing</code></p>
+
+<b>Status:</b> Working Prototype
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<a href="https://github.com/Ashvinigowda?tab=repositories">
+<img src="https://img.shields.io/badge/Explore_All_Repositories-879589?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+### 04 / Beyond Software
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>Embedded Systems & IoT</h3>
+
+Developed a smartphone-controlled robotic vehicle using Bluetooth communication and microcontroller-based motor control.
+
+<br>
+
+<img src="https://skillicons.dev/icons?i=arduino,c&theme=light"/>
+
+<p><code>Arduino UNO · HC-05 · L298N · Embedded C</code></p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>STEM & Technology Education</h3>
+
+Conducting hands-on technology experiments to help students explore electronics, sensors, programming and IoT through practical learning.
+
+<p><code>Arduino · Sensors · IoT · Prototyping</code></p>
 
 </td>
 </tr>
@@ -163,32 +293,40 @@ Arduino, Sensors, IoT, Prototyping
 
 ---
 
-### 04 / Current Focus
+### 05 / Current Focus
 
 ```yaml
+currently_building:
+  project: HastaVaani
+  domain: AI and Accessible Technology
+
 development:
   - Artificial Intelligence
   - Machine Learning
   - Computer Vision
   - Full-Stack Development
+  - Cybersecurity
 
 problem_solving:
   - Data Structures
   - Algorithms
-  - LeetCode
+  - Competitive Programming
 
 hardware:
   - ESP32
   - Arduino
   - Sensor Integration
 
-active_project:
-  - HastaVaani
+mindset:
+  - Learn
+  - Build
+  - Experiment
+  - Improve
 ```
 
 ---
 
-### 05 / GitHub Analytics
+### 06 / GitHub Analytics
 
 <div align="center">
 
@@ -204,7 +342,17 @@ active_project:
 
 ---
 
-### 06 / Contribution Activity
+### 07 / Developer Metrics & Recent Activity
+
+<div align="center">
+
+<img src="github-metrics.svg" width="85%" alt="Advanced GitHub Metrics"/>
+
+</div>
+
+---
+
+### 08 / Contribution Activity
 
 <div align="center">
 
@@ -218,16 +366,17 @@ active_project:
   <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/Ashvinigowda/Ashvinigowda/refs/heads/pacman-output/pacman-contribution-graph.svg" width="100%">
 </picture>
 
-<br><br>
-
-<img src="https://raw.githubusercontent.com/Ashvinigowda/Ashvinigowda/refs/heads/output/snake.svg" width="100%" alt="Contribution Snake"/>
-
 </div>
 
 ---
-### 07 / Problem Solving
+
+### 09 / Problem Solving
 
 <div align="center">
+
+<sub>CONSISTENCY · LOGIC · CONTINUOUS LEARNING</sub>
+
+<br><br>
 
 <a href="https://leetcode.com/u/Ashwinigowda/">
 <img width="65%" src="https://leetcard.jacoblin.cool/Ashwinigowda?colors=F5F3EF,E9E5DF,343A40,626970,879589,A3B1A4,C5B49A,A18E8E&font=JetBrains_Mono&ext=heatmap&border=0&radius=12" alt="LeetCode Statistics"/>
@@ -236,10 +385,24 @@ active_project:
 <br><br>
 
 <a href="https://leetcode.com/u/Ashwinigowda/">
-<img src="https://img.shields.io/badge/LeetCode-343A40?style=for-the-badge&logo=leetcode&logoColor=white"/>
+<img src="https://img.shields.io/badge/View_LeetCode_Profile-343A40?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
 
 </div>
+
+---
+
+### 10 / Connect
+
+<div align="center">
+
+<a href="https://github.com/Ashvinigowda">
+<img src="https://img.shields.io/badge/GitHub-343A40?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://leetcode.com/u/Ashwinigowda/">
+<img src="https://img.shields.io/badge/LeetCode-879589?style=for-the-badge&logo=leetcode&logoColor=white"/>
+</a>
 
 <br><br>
 
