@@ -230,14 +230,21 @@ active_project:
 </div>
 
 ---
-
-### 07 / Connect
+### 07 / Problem Solving
 
 <div align="center">
 
-<a href="https://github.com/Ashvinigowda">
-<img src="https://img.shields.io/badge/GitHub-343A40?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://leetcode.com/u/Ashwinigowda/">
+<img width="65%" src="https://leetcard.jacoblin.cool/Ashwinigowda?colors=F5F3EF,E9E5DF,343A40,626970,879589,A3B1A4,C5B49A,A18E8E&font=JetBrains_Mono&ext=heatmap&border=0&radius=12" alt="LeetCode Statistics"/>
 </a>
+
+<br><br>
+
+<a href="https://leetcode.com/u/Ashwinigowda/">
+<img src="https://img.shields.io/badge/LeetCode-343A40?style=for-the-badge&logo=leetcode&logoColor=white"/>
+</a>
+
+</div>
 
 <br><br>
 
