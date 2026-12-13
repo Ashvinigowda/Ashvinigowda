@@ -1,6 +1,6 @@
-
 <div align="center">
-<img src="avatar.gif" width="220" alt="Developer Avatar"/>
+
+<img src="https://raw.githubusercontent.com/Ashvinigowda/Ashvinigowda/main/avatar.gif" width="220" alt="Developer Avatar"/>
 
 <h1>Hi, I'm Ashwini.</h1>
 
@@ -10,15 +10,11 @@
 
 <br><br>
 
-<a href="https://github.com/Ashvinigowda">
 <img src="https://img.shields.io/badge/GitHub-343A40?style=flat-square&logo=github&logoColor=white"/>
-</a>
 
 <img src="https://komarev.com/ghpvc/?username=Ashvinigowda&label=Profile+Views&color=879589&style=flat-square"/>
 
 </div>
-
----
 
 ### 01 / About Me
 
