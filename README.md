@@ -236,3 +236,12 @@ active_project:
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F5F3EF,50:D6D0C6,100:A3B1A4&height=100&section=footer"/>
 
 </div>
+
+<br><br>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Ashvinigowda/Ashvinigowda/output/snake.svg" width="100%" alt="Contribution Snake"/>
+
+</div>
+
