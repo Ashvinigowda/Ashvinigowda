@@ -213,19 +213,16 @@ active_project:
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ashvinigowda&bg_color=F5F3EF&color=343A40&line=879589&point=65776A&area=true&area_color=D0D9CE&hide_border=true&custom_title=Development%20Activity" width="100%" alt="Contribution Graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ashvinigowda&bg_color=F5F3EF&color=343A40&line=879589&point=65776A&area=true&area_color=D0D9CE&hide_border=true" width="100%" alt="Contribution Graph"/>
 
 <br><br>
 
-<sub>CONTRIBUTION SNAKE</sub>
-
-<br><br>
-
-<img src="https://raw.githubusercontent.com/Ashvinigowda/Ashvinigowda/output/snake.svg" width="100%" alt="Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/Ashvinigowda/Ashvinigowda/refs/heads/output/snake.svg" width="100%" alt="Contribution Snake"/>
 
 </div>
 
 ---
+
 
 ### 07 / Connect
 
