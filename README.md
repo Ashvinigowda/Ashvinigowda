@@ -217,12 +217,19 @@ active_project:
 
 <br><br>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ashvinigowda/Ashvinigowda/refs/heads/pacman-output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ashvinigowda/Ashvinigowda/refs/heads/pacman-output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/Ashvinigowda/Ashvinigowda/refs/heads/pacman-output/pacman-contribution-graph.svg" width="100%">
+</picture>
+
+<br><br>
+
 <img src="https://raw.githubusercontent.com/Ashvinigowda/Ashvinigowda/refs/heads/output/snake.svg" width="100%" alt="Contribution Snake"/>
 
 </div>
 
 ---
-
 
 ### 07 / Connect
 
