@@ -215,6 +215,14 @@ active_project:
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ashvinigowda&bg_color=F5F3EF&color=343A40&line=879589&point=65776A&area=true&area_color=D0D9CE&hide_border=true&custom_title=Development%20Activity" width="100%" alt="Contribution Graph"/>
 
+<br><br>
+
+<sub>CONTRIBUTION SNAKE</sub>
+
+<br><br>
+
+<img src="https://raw.githubusercontent.com/Ashvinigowda/Ashvinigowda/output/snake.svg" width="100%" alt="Contribution Snake"/>
+
 </div>
 
 ---
@@ -236,12 +244,3 @@ active_project:
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F5F3EF,50:D6D0C6,100:A3B1A4&height=100&section=footer"/>
 
 </div>
-
-<br><br>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Ashvinigowda/Ashvinigowda/output/snake.svg" width="100%" alt="Contribution Snake"/>
-
-</div>
-
